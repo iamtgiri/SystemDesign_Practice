@@ -2,7 +2,12 @@
 
 This is a simple system design practice project of a document editor implemented in C++.
 
-The HTML documentation is generated locally using Doxygen
-and can be found at:
+The project demonstrates:
 
-`docs/html/index.html`
+- SOLID principles
+- Visitor pattern
+- Clean separation of concerns
+
+$\blacksquare$ HTML documentation generated using Doxygen:
+[View documentation](https://iamtgiri.github.io/OtherPages/SystemDesign_DocumentEditor/html/index.html)
+
