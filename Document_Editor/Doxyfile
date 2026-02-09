@@ -1,0 +1,74 @@
+# -------------------------------------------------
+# Project information
+# -------------------------------------------------
+
+PROJECT_NAME           = "Document Editor"
+PROJECT_BRIEF          = "SOLID-based document editor example in modern C++"
+PROJECT_NUMBER         = 1.0
+OUTPUT_DIRECTORY       = docs
+
+# -------------------------------------------------
+# Input
+# -------------------------------------------------
+
+INPUT                  = include src MainPage.md
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.cpp *.md
+
+# -------------------------------------------------
+# Extraction control
+# -------------------------------------------------
+
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+
+# -------------------------------------------------
+# Source browsing
+# -------------------------------------------------
+
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+STRIP_CODE_COMMENTS    = NO
+
+# -------------------------------------------------
+# Warnings (keep visible while learning)
+# -------------------------------------------------
+
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+
+# -------------------------------------------------
+# HTML output
+# -------------------------------------------------
+
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+HTML_DYNAMIC_MENUS     = YES
+DISABLE_INDEX          = NO
+GENERATE_TREEVIEW      = YES
+
+# -------------------------------------------------
+# Diagrams (optional but recommended)
+# Requires Graphviz installed
+# -------------------------------------------------
+
+HAVE_DOT               = YES
+CLASS_DIAGRAMS         = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+
+# -------------------------------------------------
+# Disable unused outputs
+# -------------------------------------------------
+
+GENERATE_LATEX         = NO
+GENERATE_XML           = NO
+GENERATE_RTF           = NO
+GENERATE_MAN           = NO
+GENERATE_DOCBOOK       = NO
+
+MARKDOWN_SUPPORT       = YES
+USE_MDFILE_AS_MAINPAGE = MainPage.md
