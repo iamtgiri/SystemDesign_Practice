@@ -10,4 +10,3 @@ The project demonstrates:
 
 $\blacksquare$ HTML documentation generated using Doxygen:
 [View documentation](https://iamtgiri.github.io/OtherPages/SystemDesign_DocumentEditor/html/index.html)
-
